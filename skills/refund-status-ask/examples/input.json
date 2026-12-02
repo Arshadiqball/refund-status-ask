@@ -1,0 +1,6 @@
+{
+  "records": "Order 334. Refund amount 42 promised on 2026-02-25.",
+  "anchor": "refund amount",
+  "fact": "order 334",
+  "draft": "What is the status of the refund amount of 42 for order 334, promised on 2026-02-25?"
+}
